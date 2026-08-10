@@ -1,5 +1,5 @@
-# SOCIAL: Single-cell transcriptOmics Cell-cell Interaction ALgorithm
-**Last Updated: 09/24/2024**
+# SOCIAL: Single-cell transcriptOmics Cell-cell Interaction Algorithm
+**Last Updated: 08/10/2026**: Correction to SOCIAL code; please rerun analyses using the previous version (before August 10, 2026).
 <img src="https://github.com/kwangcb/IRIS/blob/main/4-Figure/figures/biorender/png/SOCIAL%20%5Bnc%20acc%5D.png" alt="grouping">
 
 ## Overview
